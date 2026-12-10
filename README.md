@@ -1,3 +1,46 @@
-# Lesson Manager PWA
+# Lesson Manager — 日本語レッスン管理アプリ
 
-Personal PWA version of Lesson Manager.
+**[▶ 公開サイトを開く](https://meng-yuhan.github.io/lesson-manager-pwa/)**
+
+個人で日本語レッスンを教える際の、授業予定・生徒情報・売上の管理をまとめるPWAです。スマートフォンのブラウザから利用できます。
+
+## 主な機能・見どころ
+
+- カレンダーで授業予約・予定を管理
+- 生徒情報・日本語レベル・指導メモを記録、検索
+- レッスンに関連する売上と手動の売上記録を管理
+- 表示設定の変更
+- 対応ブラウザからホーム画面に追加
+
+## 使い方とデータ保存
+
+公開サイトを開き、Schedule・Students・Salesの各画面から予定や情報を登録します。対応ブラウザではメニューの「ホーム画面に追加」などからインストールできます。
+
+データは利用中のブラウザの `localStorage` に保存されます。別の端末・ブラウザとの自動同期はありません。ブラウザのサイトデータを削除すると、保存した記録も消えます。
+
+## 使用技術
+
+HTML / CSS / JavaScript / Web App Manifest / Service Worker
+
+## ファイル構成
+
+- `index.html`：アプリの入口
+- `app.js`：画面・予約・生徒・売上管理
+- `styles.css`：スタイル
+- `manifest.webmanifest`：PWA設定
+- `sw.js`：Service Worker
+- `icon.svg` / `icon-512.png`：アプリアイコン
+
+## ローカルで確認する
+
+ビルドやパッケージのインストールは不要です。このリポジトリをダウンロードし、フォルダ内で次を実行します。
+
+```sh
+python3 -m http.server 8000
+```
+
+ブラウザで <http://localhost:8000/> を開きます。
+
+## 公開・更新
+
+GitHub Pagesの `main` ブランチ・ルートフォルダ（`/`）から公開しています。ファイルを編集して `main` に反映すると、公開サイトが更新されます。
